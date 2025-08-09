@@ -26,7 +26,7 @@ public class LoginClass {
 	void testLogin() {
 		LoginFuctionality login=new LoginFuctionality(driver);
 		login.setUserName("Admin");
-		login.setPassword("admin123");
+		login.setPassword("admin789");
 	}
 	
 	@AfterClass
